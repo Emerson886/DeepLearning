@@ -1,5 +1,5 @@
 # DeepLearning
-My graduation design pository.
+My graduation design repository.
 
 ## 项目一：PCBDetectionBasedOnYOLOv8
 这是一个关于PCB缺陷检测的检测系统，history用于存储检测历史(格式为json)，model用于存储模型权重文件(.bt)，ui用于存储主程序和ui文件
